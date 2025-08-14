@@ -1,9 +1,10 @@
 function reverseArray(arr) {
-    return arr.slice().reverse();
+    var reversed = [];
+    for (var i = arr.length - 1; i >= 0; i--) {
+        reversed.push(arr[i]);
+    }
+    return reversed;
 }
-var numbers = [1, 2, 3, 4, 5];
-var strings = ["apple", "banana", "cherry"];
-var booleans = [true, false, true];
-console.log(reverseArray(numbers));
-console.log(reverseArray(strings));
-console.log(reverseArray(booleans));
+// Test cases giống ảnh
+console.log(reverseArray([1, 2, 3])); // Output: [3, 2, 1]
+console.log(reverseArray(['a', 'b', 'c'])); // Output: ['c', 'b', 'a']
